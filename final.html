@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>LoveGhost — финал</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="hearts"><span>❤</span><span>❤</span><span>❤</span><span>❤</span><span>❤</span><span>❤</span></div>
+<div class="particles" id="particles"></div>
+<div class="blurs">
+  <span class="blur one"></span>
+  <span class="blur two"></span>
+  <span class="blur three"></span>
+</div>
+<main>
+
+<section class="section center">
+  <div class="final-card">
+    <div class="kicker">♡ и последнее</div>
+    <h2 class="serif" style="margin-top:12px;">Последняя мысль</h2>
+    <p class="lead">
+      Иногда после всех слов остаётся только одна фраза.
+      Самая простая.
+      Но, может быть, самая честная.
+    </p>
+    <div class="btn-row"><button class="btn" id="finalBtn">Нажми</button></div>
+    <div class="final-text" id="finalText">
+      ты мой главный фильм <span class="heart-burst">❤️</span>
+    </div>
+  </div>
+</section>
+<div class="footer">
+  <p>Это маленькая открытка для тебя ❤️</p>
+  <div class="sig">С любовью, от того, кто очень бережно думает о тебе</div>
+</div>
+
+</main>
+<script src="script.js"></script>
+
+<script>
+const final = document.getElementById('finalText');
+final.style.display = 'none';
+document.getElementById('finalBtn').addEventListener('click', () => {
+  final.style.display = 'block';
+  requestAnimationFrame(() => final.classList.add('show'));
+});
+</script>
+
+</body>
+</html>

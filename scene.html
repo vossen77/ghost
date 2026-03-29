@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>LoveGhost — сцена</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="hearts"><span>❤</span><span>❤</span><span>❤</span><span>❤</span><span>❤</span><span>❤</span></div>
+<div class="particles" id="particles"></div>
+<div class="blurs">
+  <span class="blur one"></span>
+  <span class="blur two"></span>
+  <span class="blur three"></span>
+</div>
+<main>
+
+<section class="section film-stage">
+  <div class="film-light"></div>
+  <div class="grid two">
+    <div>
+      <div class="kicker">♡ маленькое признание через кино</div>
+      <h2 class="serif" style="margin-top:12px;">Три метра над уровнем неба</h2>
+      <div class="meta">Таймкод: <strong id="time">1:22:45</strong></div>
+
+      <div id="typedContent" class="typed-block handwritten"></div>
+
+      <div class="btn-row">
+        <button class="btn secondary" onclick="openSearch()">Открыть поиск фильма</button>
+      </div>
+
+      <p class="note">
+        Если поиск не открылся, просто введи в браузере:
+        <strong>три метра над уровнем неба смотреть</strong>
+      </p>
+    </div>
+    <div>
+      <div class="frame-card">
+        <img src="frame.jpg" alt="Кадр из фильма Три метра над уровнем неба">
+      </div>
+    </div>
+  </div>
+  <div class="btn-row" style="margin-top:18px;"><a class="btn" href="final.html">Дальше</a></div>
+</section>
+
+</main>
+<script src="script.js"></script>
+
+<script>
+typeBlock('typedContent', [
+  { tag:'p', className:'handwritten', text:'Я выбрал именно этот момент, потому что в нём есть ощущение, которое сложно объяснить словами.' },
+  { tag:'p', className:'handwritten', text:'Это про то, как один человек вдруг становится для тебя немного важнее, чем весь остальной шум вокруг.' },
+  { tag:'p', className:'handwritten', text:'Про то, как хочется быть рядом чуть дольше. Слушать внимательнее. Запоминать взгляд бережнее.' },
+  { tag:'div', className:'quote handwritten', text:'Если однажды ты посмотришь эту сцену, просто знай — в тот момент я думал о тебе.' }
+]);
+</script>
+
+</body>
+</html>
